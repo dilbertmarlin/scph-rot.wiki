@@ -26,7 +26,9 @@ Pre-rendered movies, sprites and games that reuse packet memory can leave few ma
 
 ## Game profiles and 3D controls
 
-Check the badge beside **Instant Effects**. The studio reads the disc boot serial when available and falls back to serial detection in emulated RAM. A filename alone cannot activate special controls. A recognized game adds controls below the monitor and named memory targets. Other titles use **Hardware GPU Auto-Detect**. Start with the generic GPU presets, then scan for targets in [Laboratory](https://github.com/dilbertmarlin/scph-rot/wiki/Memory). Different regions and revisions can store data in different places.
+Check the badge beside **Instant Effects**. The studio reads the disc boot serial when available and falls back to serial detection in emulated RAM. A filename alone cannot activate special controls. See [Game profiles and research](https://github.com/dilbertmarlin/scph-rot/wiki/Game-profiles) for recognized serials and the editions used to map each game.
+
+A recognized game adds controls below the monitor and named memory targets. Other titles use **GPU Auto-Detect**. Start with the generic GPU presets, then scan for targets in [Laboratory](https://github.com/dilbertmarlin/scph-rot/wiki/Memory). You can [use an LLM to develop a new profile](https://github.com/dilbertmarlin/scph-rot/wiki/Adding-a-game-with-an-LLM) from your findings.
 
 | Profile | Try this in gameplay | Return the sliders to normal |
 | --- | --- | --- |

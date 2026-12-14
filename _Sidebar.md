@@ -7,6 +7,11 @@
 - [Your first session](https://github.com/dilbertmarlin/scph-rot/wiki/First-session)
 - [Illustrated walkthrough](https://github.com/dilbertmarlin/scph-rot/wiki/Walkthrough)
 
+## Game profiles
+
+- [Game profiles and research](https://github.com/dilbertmarlin/scph-rot/wiki/Game-profiles)
+- [Add a game with an LLM](https://github.com/dilbertmarlin/scph-rot/wiki/Adding-a-game-with-an-LLM)
+
 ## Create a look
 
 - [Corrupting games](https://github.com/dilbertmarlin/scph-rot/wiki/Game-corruption)
