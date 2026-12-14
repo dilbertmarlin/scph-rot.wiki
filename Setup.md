@@ -1,12 +1,15 @@
 # Setup
 
-Start with a writable folder and [Node.js 18 or newer](https://nodejs.org/). Both built-in sessions work without a game disc. For retail games, provide your own disc images and any BIOS you use. See [Updating and backups](https://github.com/dilbertmarlin/scph-rot/wiki/Updating-and-backups) before replacing an existing copy.
+Start with a writable folder. The Windows launcher manages its own copy of Node.js. Linux, macOS and the manual launchers need [Node.js 18 or newer](https://nodejs.org/). Both built-in sessions work without a game disc. For retail games, provide your own disc images and any BIOS you use. See [Updating and backups](https://github.com/dilbertmarlin/scph-rot/wiki/Updating-and-backups) before replacing an existing copy.
 
 ## Windows
 
 1. Extract the [Windows ZIP](https://github.com/dilbertmarlin/scph-rot/releases/latest/download/scph-rot-windows.zip) to a writable folder. No npm packages are required.
-2. Double-click **`launch.bat`**. On first run it downloads PCSX-Redux into `emulator/` and opens [the studio](http://127.0.0.1:3333). Keep the terminal open. The browser, Node host and emulator run on the same computer.
-3. When the start screen appears, choose a session.
+2. On Windows x64, double-click **`SCPH-ROT.exe`**. The first time, approve the missing downloads. The launcher verifies each file with SHA-256 and places portable Node.js (91 MB) in `runtime/` and PCSX-Redux (51 MB) in `emulator/`. Later launches can use those files offline.
+3. The studio opens in your default browser. Keep the small launcher window open. **Open studio** brings the studio back if you close the tab. Choose **Help → Illustrated guide** for the local manual.
+4. To quit, save your work, close PCSX-Redux, then choose **Stop studio** in the launcher.
+
+**Already using Node.js?** Double-click **`launch.bat`** for the terminal launcher. It can download PCSX-Redux on first launch. Keep the terminal open until you finish, then press **Ctrl+C**.
 
 **Manual install.** With `emulator/pcsx-redux.exe` already installed, run `npm start` and open [the studio](http://127.0.0.1:3333). If the port is occupied by an application the launcher cannot identify as its own, save your work and close that application before retrying.
 
@@ -33,7 +36,7 @@ Redux stores settings and save states in `~/Library/Application Support/pcsx-red
 
 ## Choose a session
 
-[![The start screen offers Load Game / BIOS, 3D Test Scene and Video Synth](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.1.1/docs/screenshots/start.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.1.1/docs/screenshots/start.jpg)
+[![The start screen offers Load Game / BIOS, 3D Test Scene and Video Synth](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.2.0/docs/screenshots/start.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.2.0/docs/screenshots/start.jpg)
 
 | Start with | First thing to try |
 | --- | --- |
@@ -45,7 +48,7 @@ Save your progress before launching another game, the cabin or the synth. They s
 
 ## Games and controls
 
-[![The disc library with a BIOS selector, folder picker and Play buttons](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.1.1/docs/screenshots/game-launcher.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.1.1/docs/screenshots/game-launcher.jpg)
+[![The disc library with a BIOS selector, folder picker and Play buttons](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.2.0/docs/screenshots/game-launcher.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.2.0/docs/screenshots/game-launcher.jpg)
 
 - **Disc library.** The scanner looks up to four folders deep for `.cue`, `.chd`, `.pbp`, `.iso`, `.img`, `.mdf` and `.bin` files. Keep the tracks next to their cue sheet and select the **CUE** entry for a multi-track disc. You can also paste a folder path and choose **Rescan**.
 - **BIOS.** Use **Browse BIOS...** to select your own BIOS or choose **OpenBIOS**. If the built-in scene fails to start, check for `openbios.bin` in the emulator folder, the PCSX-Redux data folder or the emulator's configured BIOS path. On Windows, the first use of the native file picker compiles `scripts/Picker.cs` with the Windows .NET Framework compiler.

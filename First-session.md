@@ -2,7 +2,7 @@
 
 SCPH-ROT opens in **Simple** on first use. Try **3D Test Scene** for the quickest start. Once the cabin appears, choose a picture under **Quick effects**. Try **Wave** at 55%, then **Melt**. Each click replaces the previous quick effect. **Surprise me** (**B**) picks another one.
 
-[![Simple mode with Wave bending the cabin at 55% strength, six effect previews and Undo below](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.1.1/docs/screenshots/simple.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.1.1/docs/screenshots/simple.jpg)
+[![Simple mode with Wave bending the cabin at 55% strength, six effect previews and Undo below](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.2.0/docs/screenshots/simple.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.2.0/docs/screenshots/simple.jpg)
 
 - **Undo** steps back one change. **Clear** removes the quick effect. Both let you keep playing. If you added other effects in Advanced, those can still be running.
 - **Advanced** below the monitor opens Studio, Performance and Laboratory. Use it to stack effects, edit memory or save a scene. Return to **Simple** without restarting the PS1. Your browser remembers your choice.
@@ -14,6 +14,6 @@ Choose **3D Test Scene**. Drag the monitor to look around. Choose **Advanced →
 
 | Clean cabin used for preset previews | Corrupted cabin on the title screen |
 | :---: | :---: |
-| ![Dusk scene with a lit cabin, pine trees and mountains](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.1.1/public/alpine-dusk.png) | ![The same cabin with displaced geometry, shifted colors and torn textures](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.1.1/public/alpine-rot.png) |
+| ![Dusk scene with a lit cabin, pine trees and mountains](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.2.0/public/alpine-dusk.png) | ![The same cabin with displaced geometry, shifted colors and torn textures](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.2.0/public/alpine-rot.png) |
 
 Ready to try a disc? Follow the [illustrated walkthrough](https://github.com/dilbertmarlin/scph-rot/wiki/Walkthrough). To make visuals without a game, try [Video Synth](https://github.com/dilbertmarlin/scph-rot/wiki/Video-Synth).

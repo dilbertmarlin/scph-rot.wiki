@@ -24,10 +24,10 @@ New to the studio? Choose **3D Test Scene**, point the camera at the cabin and t
 ## Maintain the studio
 
 - [Troubleshooting](https://github.com/dilbertmarlin/scph-rot/wiki/Troubleshooting) — Resolve launch, connection and disc problems.
-- [Updating and backups](https://github.com/dilbertmarlin/scph-rot/wiki/Updating-and-backups) — Move saves, recipes and settings to a fresh install.
+- [Updating and backups](https://github.com/dilbertmarlin/scph-rot/wiki/Updating-and-backups) — Check for updates, save a backup or restore your work in a fresh install.
 - [Configuration](https://github.com/dilbertmarlin/scph-rot/wiki/Configuration) — Change paths and ports or find local data.
 - [Architecture and development](https://github.com/dilbertmarlin/scph-rot/wiki/Development) — Run tests, rebuild the PS1 programs and contribute.
 
-[![Live effect pads and A/B mix in a running game](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.1.1/docs/screenshots/game-live.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.1.1/docs/screenshots/game-live.jpg)
+[![Live effect pads and A/B mix in a running game](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.2.0/docs/screenshots/game-live.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.2.0/docs/screenshots/game-live.jpg)
 
 [Latest download and release notes](https://github.com/dilbertmarlin/scph-rot/releases/latest) · [Report a problem](https://github.com/dilbertmarlin/scph-rot/issues)
