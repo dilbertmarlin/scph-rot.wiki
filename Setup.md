@@ -36,7 +36,7 @@ Redux stores settings and save states in `~/Library/Application Support/pcsx-red
 
 ## Choose a session
 
-[![The start screen offers Load Game / BIOS, 3D Test Scene and Video Synth](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.1/docs/screenshots/start.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.1/docs/screenshots/start.jpg)
+[![The start screen offers Load Game / BIOS, 3D Test Scene and Video Synth](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.2/docs/screenshots/start.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.2/docs/screenshots/start.jpg)
 
 | Start with | First thing to try |
 | --- | --- |
@@ -48,7 +48,7 @@ Save your progress before launching another game, the cabin or the synth. They s
 
 ## Games and controls
 
-[![The disc library with a BIOS selector, folder picker and Play buttons](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.1/docs/screenshots/game-launcher.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.1/docs/screenshots/game-launcher.jpg)
+[![The disc library with a BIOS selector, folder picker and Play buttons](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.2/docs/screenshots/game-launcher.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.2/docs/screenshots/game-launcher.jpg)
 
 - **Disc library.** The scanner looks up to four folders deep for `.cue`, `.chd`, `.pbp`, `.iso`, `.img`, `.mdf` and `.bin` files. Keep the tracks next to their cue sheet and select the **CUE** entry for a multi-track disc. You can also paste a folder path and choose **Rescan**.
 - **BIOS.** Use **Browse BIOS...** to select your own BIOS or choose **OpenBIOS**. If the built-in scene fails to start, check for `openbios.bin` in the emulator folder, the PCSX-Redux data folder or the emulator's configured BIOS path. On Windows, the first use of the native file picker compiles `scripts/Picker.cs` with the Windows .NET Framework compiler.

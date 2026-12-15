@@ -18,7 +18,7 @@ New to the studio? Choose **3D Test Scene**, point the camera at the cabin and t
 ## Create a look
 
 - [Corrupting games](https://github.com/dilbertmarlin/scph-rot/wiki/Game-corruption) — Pick a wall, change its texture or make the room move to a beat.
-- [Effects](https://github.com/dilbertmarlin/scph-rot/wiki/Effects) — Compare presets and learn what each control changes.
+- [Effects](https://github.com/dilbertmarlin/scph-rot/wiki/Effects) — Compare presets, including Gran Turismo 2 geometry, replay camera, video and texture controls.
 - [RAM and video memory](https://github.com/dilbertmarlin/scph-rot/wiki/Memory) — Find a moving target and edit a small region.
 - [PS1 Video Synth](https://github.com/dilbertmarlin/scph-rot/wiki/Video-Synth) — Layer patterns, route audio and feed video into the PS1.
 
@@ -35,6 +35,6 @@ New to the studio? Choose **3D Test Scene**, point the camera at the cabin and t
 - [Configuration](https://github.com/dilbertmarlin/scph-rot/wiki/Configuration) — Change paths and ports or find local data.
 - [Architecture and development](https://github.com/dilbertmarlin/scph-rot/wiki/Development) — Run tests, rebuild the PS1 programs and contribute.
 
-[![Live effect pads and A/B mix in a running game](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.1/docs/screenshots/game-live.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.1/docs/screenshots/game-live.jpg)
+[![Live effect pads and A/B mix in a running game](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.2/docs/screenshots/game-live.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.2/docs/screenshots/game-live.jpg)
 
 [Latest download and release notes](https://github.com/dilbertmarlin/scph-rot/releases/latest) · [Report a problem](https://github.com/dilbertmarlin/scph-rot/issues)
