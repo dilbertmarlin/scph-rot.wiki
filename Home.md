@@ -10,7 +10,7 @@ New to the studio? Choose **3D Test Scene**, point the camera at the cabin and t
 
 ## Game profiles
 
-- [Game profiles and research](https://github.com/dilbertmarlin/scph-rot/wiki/Game-profiles) — See what we've mapped in Tomb Raider, Dead or Alive and Germs, and which editions need testing.
+- [Game profiles and research](https://github.com/dilbertmarlin/scph-rot/wiki/Game-profiles) — See what we've mapped in Tomb Raider, Dead or Alive, Germs and Gran Turismo 2, and which discs need testing.
 - [Add a game with an LLM](https://github.com/dilbertmarlin/scph-rot/wiki/Adding-a-game-with-an-LLM) — Use the starter prompts to reverse engineer one effect in a game you know.
 
 **Have a working profile?** [Send a pull request](https://github.com/dilbertmarlin/scph-rot/blob/main/CONTRIBUTING.md). Your coding assistant can write up the findings and tests for you.
@@ -35,6 +35,6 @@ New to the studio? Choose **3D Test Scene**, point the camera at the cabin and t
 - [Configuration](https://github.com/dilbertmarlin/scph-rot/wiki/Configuration) — Change paths and ports or find local data.
 - [Architecture and development](https://github.com/dilbertmarlin/scph-rot/wiki/Development) — Run tests, rebuild the PS1 programs and contribute.
 
-[![Live effect pads and A/B mix in a running game](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.0/docs/screenshots/game-live.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.0/docs/screenshots/game-live.jpg)
+[![Live effect pads and A/B mix in a running game](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.1/docs/screenshots/game-live.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.1/docs/screenshots/game-live.jpg)
 
 [Latest download and release notes](https://github.com/dilbertmarlin/scph-rot/releases/latest) · [Report a problem](https://github.com/dilbertmarlin/scph-rot/issues)
