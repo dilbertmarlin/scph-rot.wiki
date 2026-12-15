@@ -6,7 +6,7 @@ Save a checkpoint and a named bookmark before writing to memory. You can inspect
 
 **Find RAM by movement.** In **Laboratory → Discover**, expand **Find RAM by movement**. With the game running, stand still and click **1. Sample idle**. Click **2. Sample action** and turn or walk when prompted. Repeat the action pass to keep only addresses that changed on every pass and stayed quiet at idle. The **Activity** list ranks candidate ranges. **Inspect** or **Save** a result before using it as a RAM target. Animation and timers can still cause false matches.
 
-[![Video Memory showing the screen buffers, color palettes and texture pages alongside the Tomb Raider RAM activity scan](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.2/docs/screenshots/game-discover.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.2/docs/screenshots/game-discover.jpg)
+[![Video Memory showing the screen buffers, color palettes and texture pages alongside the Tomb Raider RAM activity scan](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.3/docs/screenshots/game-discover.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.3/docs/screenshots/game-discover.jpg)
 
 Open **Laboratory → Discover → Scan game** during movement. Each block in the heatmap covers 4 KiB of main memory. Brighter blocks changed more during the scan. Use **Textures**, **Geometry**, **Lighting** and **Activity** to narrow the results. A busy block might hold a timer, animation or drawing commands. Scan results are clues, and the same address can serve a different purpose after a level change.
 
@@ -14,7 +14,7 @@ To investigate a promising target with a coding assistant, open **Laboratory →
 
 ## Edit a texture
 
-[![VRAM editor with a 256 by 256 selection starting at 448, 0, brush controls, Invert and Undo write](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.2/docs/screenshots/game-vram.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.2/docs/screenshots/game-vram.jpg)
+[![VRAM editor with a 256 by 256 selection starting at 448, 0, brush controls, Invert and Undo write](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.3/docs/screenshots/game-vram.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.3/docs/screenshots/game-vram.jpg)
 
 In **Video Memory**, drag a small rectangle and choose **Laboratory → VRAM → Read selection**. Paint, Shift-click to sample a color, or try **Invert**. Edits stay in the preview until **Write changes**. **Undo write** reverses that write.
 
