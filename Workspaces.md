@@ -14,7 +14,9 @@ On a narrow window the workspaces move below the monitor. Scroll down to reach t
 
 **Live.** Star presets in **Studio → Effects** to choose your pads. The same mix fader appears in **Performance → Live** once both A/B slots are filled.
 
-**Macros.** Each of the eight sliders controls one setting. **↻** follows the current controls, so adding or bypassing a layer can change what a slider does. Choose a named control from the menu to keep that assignment fixed. If the control is unavailable, the slider shows **Offline** until the control returns or you choose another one. [See how Total Wreck uses all eight sliders](https://github.com/dilbertmarlin/scph-rot/wiki/Effects#gran-turismo-2).
+**Macros.** Each of the eight sliders controls one setting. **↻** follows the active controls, so adding or bypassing a layer can change what a slider does. Choose a control by name to keep the slider assigned to it during bypass. [See how Total Wreck uses all eight sliders](https://github.com/dilbertmarlin/scph-rot/wiki/Effects#gran-turismo-2).
+
+**Two copies of the same effect.** In Gran Turismo 2, stack **Accordion Body** twice. Assign one slider to **speed** and another to **speed (2)**. Bypass the first copy in the Active Signal Rack. Its slider shows **Offline** and ignores MIDI input. The second slider still controls the second copy. Click **BYP** to bring the first copy and its slider back. If you delete or reorder copies, check the assignments again.
 
 **MIDI.** Go to **Performance → MIDI → Connect MIDI**, choose a macro, pad or the A/B fader, click **Learn**, then move a CC knob or play a note. Leaving the tab cancels Learn. Existing mappings keep working. Web MIDI requires a compatible browser and permission.
 
@@ -22,7 +24,7 @@ On a narrow window the workspaces move below the monitor. Scroll down to reach t
 
 **Studio → Scenes → Corruption history** keeps up to 12 temporary PS1 snapshots with thumbnails. Use **Keep frame** or leave **Auto-capture after edits** on. Restoring a frame replaces the current undo stack. Save a scene before switching programs or reloading the browser if you want to keep it.
 
-[![Nine frame captures rendered by the PS1 in Evolution, with the original two-layer synth restored](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.3/docs/screenshots/evolution-live.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.3/docs/screenshots/evolution-live.jpg)
+[![Nine frame captures rendered by the PS1 in Evolution, with the original two-layer synth restored](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/docs/screenshots/evolution-live.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/docs/screenshots/evolution-live.jpg)
 
 In **Studio → Evolution**, choose **Capture parent** with the PS1 running. Evolution briefly takes over the emulator, restores the same starting state between variations, then returns to it. Keep the RAM loop and image pin off while rendering. Click a preview to apply its settings. **Lock parameters** preserves selected controls when you choose **Generate 9**.
 

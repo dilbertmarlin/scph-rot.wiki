@@ -15,7 +15,7 @@ Start with the part of the game you want to change. The **Apply to** row, the **
 
 ## Pick a surface on screen
 
-[![A small wall section selected on the cabin, with the matching PS1 texture and the result of Bit rotate](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.3/docs/screenshots/pick-surface.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.3/docs/screenshots/pick-surface.jpg)
+[![A small wall section selected on the cabin, with the matching PS1 texture and the result of Bit rotate](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/docs/screenshots/pick-surface.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/docs/screenshots/pick-surface.jpg)
 
 1. Save a checkpoint in a textured scene. In **Studio → Effects → Surfaces**, click **Pick**, then click the PS1 screen. Pause for a moving target. The studio maps textured polygons in RAM to likely texture coordinates. Choose another thumbnail if several polygons overlap.
 2. Try **Bit rotate** at a low amount, then **Corrupt**. For one-click edits, enable **Corrupt immediately on pick**. **Brush** paints along the pointer's path with the selected radius. **Unpin** lets you switch textures. The same patch can appear on several objects.
@@ -49,7 +49,7 @@ A recognized game adds controls below the monitor and named memory targets. Othe
 
 | One-shot texture edit | A sound-driven effect |
 | --- | --- |
-| [![Glitch and Warp with VHS Tear selected, Intensity at 25 percent and Live unchecked](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.3/docs/screenshots/game-vhs.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.3/docs/screenshots/game-vhs.jpg) | [![Patchbay with Music Bass driving GPU Polygon Shatter through a cable at 40 percent gain](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.3/docs/screenshots/game-patchbay.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.3/docs/screenshots/game-patchbay.jpg) |
+| [![Glitch and Warp with VHS Tear selected, Intensity at 25 percent and Live unchecked](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/docs/screenshots/game-vhs.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/docs/screenshots/game-vhs.jpg) | [![Patchbay with Music Bass driving GPU Polygon Shatter through a cable at 40 percent gain](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/docs/screenshots/game-patchbay.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/docs/screenshots/game-patchbay.jpg) |
 
 ## Make the room move to the bass
 

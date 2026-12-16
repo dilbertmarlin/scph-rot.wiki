@@ -58,7 +58,7 @@ On either North American disc, wait at the title screen for the Shelby GT350 ’
 
 **PS1 geometry** changes the models and replay camera in emulated RAM. Watch the result in both PCSX-Redux and the studio.
 
-![Illustrated comparison of the clean view, stretching bodywork, enlarged wheels, buckled road, leaning scenery, two camera views and Total Wreck.](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.3/docs/screenshots/gt2-geometry.png)
+![Illustrated comparison of the clean view, stretching bodywork, enlarged wheels, buckled road, leaning scenery, two camera views and Total Wreck.](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/docs/screenshots/gt2-geometry.png)
 
 | Preset | What to watch |
 | --- | --- |
@@ -87,7 +87,7 @@ Use **Undo** for the last edit or **Stop All** to restore the geometry. Checkpoi
 
 **Studio video** processes the 15-bit picture and HUD sent to the studio and recorder. The separate PCSX-Redux window and game memory stay unchanged. Watch **PS1 Screen** and raise **Coverage from bottom** in the rack to extend an effect higher up the picture.
 
-![Illustrations of seven Studio video presets followed by Body Static and Zebra Road, the two VRAM edits.](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.3/docs/screenshots/gt2-presets.png)
+![Illustrations of seven Studio video presets followed by Body Static and Zebra Road, the two VRAM edits.](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/docs/screenshots/gt2-presets.png)
 
 | Preset | What to watch |
 | --- | --- |
