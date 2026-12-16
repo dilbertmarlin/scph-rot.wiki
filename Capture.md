@@ -2,7 +2,7 @@
 
 Use **P** for a still, **L** to save the recent past, or **V** to record from now on. Save a [timeline](https://github.com/dilbertmarlin/scph-rot/wiki/Workspaces#what-should-i-save) if you want to edit the controls later.
 
-[![Capture configured for 30 fps instant replay with the built-in demo beat and an exported WebM with Opus audio](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/docs/screenshots/replay-sound.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/docs/screenshots/replay-sound.jpg)
+[![Capture configured for 30 fps instant replay with the built-in demo beat and an exported WebM with Opus audio](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.5/docs/screenshots/replay-sound.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.5/docs/screenshots/replay-sound.jpg)
 
 Open **Capture...** to save a PNG, a looping GIF or a WebM of the last 10, 15, 20 or 30 seconds. Choose a replay rate of up to 15, 30 or 60 fps before the action. Changing the rate or turning replay off clears the buffer. The 64 MiB video budget can shorten clips or reduce resolution. The actual rate depends on the game, emulator and browser.
 

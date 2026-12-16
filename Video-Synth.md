@@ -2,31 +2,31 @@
 
 Choose **Video Synth** on the title screen, then **Demo Beat** for a 128 BPM pulse. If another program is running, save your progress and choose **Load Game / BIOS → Video Synth**. Confirm to replace the current PS1 session. In **Simple**, select **Julia Bloom** under **Visual pattern**, then try **Afterglow**. Drag on the monitor to change the shape and color.
 
-[![Julia Bloom in Simple mode with Afterglow, pattern selector and audio controls](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/docs/screenshots/simple-synth.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/docs/screenshots/simple-synth.jpg)
+[![Julia Bloom in Simple mode with Afterglow, pattern selector and audio controls](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.5/docs/screenshots/simple-synth.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.5/docs/screenshots/simple-synth.jpg)
 
 The six synth effects adjust the same faders you see in **Advanced → Studio → Effects**. Choosing a tile replaces the manual fader mix. **Clear** zeros those faders and leaves audio routing in place. **Undo** brings the mix back.
 
 Choose **Advanced → Studio → Synth**, then **Originals** or **Fractals & video** to browse eleven patterns.
 
-[![Crystal Grove with the six synth patterns and live Demo Beat levels](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/docs/screenshots/synth.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/docs/screenshots/synth.jpg)
+[![Crystal Grove with the six synth patterns and live Demo Beat levels](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.5/docs/screenshots/synth.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.5/docs/screenshots/synth.jpg)
 
 Video Synth boots its own PS1 program, `homebrew/synth.exe`. It draws the geometry, shading, feedback and corruption on the emulated PS1 GPU at 320 × 240. It has its own profile, bookmarks and recovery saves. The cabin executable and textures stay unloaded.
 
 | Julia Bloom | Crystal Grove | Hypercube |
 | :---: | :---: | :---: |
-| ![Nested contours of a moving Julia set](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/public/synth-3.png) | ![Recursively branching crystal prisms](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/public/synth-5.png) | ![Rotating projections of nested tesseracts](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/public/synth-6.png) |
+| ![Nested contours of a moving Julia set](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.5/public/synth-3.png) | ![Recursively branching crystal prisms](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.5/public/synth-5.png) | ![Rotating projections of nested tesseracts](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.5/public/synth-6.png) |
 | **Spiral Tunnel** | **Kaleidoscope** | **Ribbon Orbit** |
-| ![Violet spiral of illuminated rings](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/public/synth-1.png) | ![Green and blue crystal petals](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/public/synth-2.png) | ![Intertwined ribbons with rainbow trails](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/public/synth-4.png) |
+| ![Violet spiral of illuminated rings](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.5/public/synth-1.png) | ![Green and blue crystal petals](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.5/public/synth-2.png) | ![Intertwined ribbons with rainbow trails](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.5/public/synth-4.png) |
 
 Drag horizontally on the PS1 screen to change hue and vertically to change warp. Use the pattern selector under the monitor to switch looks while keeping the current effects and routes. All eleven patterns animate in silence.
 
 | Mandelbulb | Polyhedral Nest | Strange Attractor | Impossible Loop | Video Prism |
 | --- | --- | --- | --- | --- |
-| ![Mandelbulb](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/public/synth-7.png) | ![Recursive polyhedra](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/public/synth-8.png) | ![Lorenz attractor](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/public/synth-9.png) | ![Impossible triangle](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/public/synth-10.png) | ![Moving material sheet](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/public/synth-11.png) |
+| ![Mandelbulb](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.5/public/synth-7.png) | ![Recursive polyhedra](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.5/public/synth-8.png) | ![Lorenz attractor](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.5/public/synth-9.png) | ![Impossible triangle](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.5/public/synth-10.png) | ![Moving material sheet](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.5/public/synth-11.png) |
 
 ## Combine generators and feed the picture back
 
-[![Mandelbulb and Polyhedral Nest combined using the PS1 additive blend](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/docs/screenshots/synth-layers.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/docs/screenshots/synth-layers.jpg)
+[![Mandelbulb and Polyhedral Nest combined using the PS1 additive blend](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.5/docs/screenshots/synth-layers.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.5/docs/screenshots/synth-layers.jpg)
 
 1. In **Studio → Synth**, choose **Mandelbulb**, then open **Layer B**. Set **Source B** to **Polyhedral Nest** and **Blend** to **Add**. Use **B level**, **B hue**, **B speed** and **B warp** to shape the second generator. Try **Average**, **Subtract** and **Glow**. Two dense generators can draw fewer distinct frames than the monitor refresh rate.
 2. Raise **Trails**. Open **Recursive feedback** and try **Zoom** at 55 with **Rotation** at 48. Both controls are neutral at 50. Use **Decay**, **Color shift** and **Displace** to shape the echoes.
@@ -44,7 +44,7 @@ Press **B** or choose **Corrupt Synth** to try a random combination. Open **Effe
 
 | Hypercube with Bad sync | Julia Bloom driven by five audio routes |
 | :---: | :---: |
-| [![Synth effects and GPU controls](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/docs/screenshots/synth-effects.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/docs/screenshots/synth-effects.jpg) | [![Audio routes with signed depths and frequency meters](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/docs/screenshots/synth-routing.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/docs/screenshots/synth-routing.jpg) |
+| [![Synth effects and GPU controls](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.5/docs/screenshots/synth-effects.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.5/docs/screenshots/synth-effects.jpg) | [![Audio routes with signed depths and frequency meters](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.5/docs/screenshots/synth-routing.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.5/docs/screenshots/synth-routing.jpg) |
 
 1. Click **Map Audio...** and choose **Demo Beat**, **Load Song...** or **Mic**. You can also drop a song onto the audio panel.
 2. Choose **Beat damage** to send bass to vertex tear, mids to RGB echo, highs to color rot and beats to scan slip. **Motion** replaces the routes with a set of picture controls.
@@ -59,7 +59,7 @@ Save a **Scene** to keep the pattern, controls and routing. Press **T** to recor
 
 | Synth buffers | Full VRAM |
 | --- | --- |
-| [![Ribbon Orbit in the two PS1 frame buffers alongside the synth corruption controls](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/docs/screenshots/synth-memory.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/docs/screenshots/synth-memory.jpg) | [![The same two pages in physical memory with the remaining VRAM empty](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/docs/screenshots/synth-full-vram.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/docs/screenshots/synth-full-vram.jpg) |
+| [![Ribbon Orbit in the two PS1 frame buffers alongside the synth corruption controls](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.5/docs/screenshots/synth-memory.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.5/docs/screenshots/synth-memory.jpg) | [![The same two pages in physical memory with the remaining VRAM empty](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.5/docs/screenshots/synth-full-vram.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.5/docs/screenshots/synth-full-vram.jpg) |
 
 Choose **Video Memory → Synth buffers** to see both 320 × 240 pages side by side. The PS1 draws into one page while displaying the other, then swaps them. Click a buffer or drag a rectangle to select it for **Laboratory → VRAM**. The coordinates refer to physical memory in both layouts. **Full VRAM** shows all 1024 × 512 words. The two display buffers begin at (0, 0) and (0, 240). **INPUT** begins at (320, 0) and **LAYER B** at (320, 256) when in use.
 
@@ -67,11 +67,11 @@ Choose **Video Memory → Synth buffers** to see both 320 × 240 pages side by s
 
 | Play the six corruption pads | Mix two patterns |
 | --- | --- |
-| [![Spiral Tunnel with Live macros and effect pads](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/docs/screenshots/performance-live.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/docs/screenshots/performance-live.jpg) | [![Spiral Tunnel and Julia Bloom in A/B Mix at 50/50](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/docs/screenshots/performance.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/docs/screenshots/performance.jpg) |
+| [![Spiral Tunnel with Live macros and effect pads](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.5/docs/screenshots/performance-live.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.5/docs/screenshots/performance-live.jpg) | [![Spiral Tunnel and Julia Bloom in A/B Mix at 50/50](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.5/docs/screenshots/performance.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.5/docs/screenshots/performance.jpg) |
 | In **Performance → Live**, try **Afterglow** and use the faders to change speed, warp and trails. | Start **Spiral Tunnel** and choose **Performance → A/B Mix → Set A**. Switch to **Julia Bloom** below the monitor and click **Set B**. The pattern changes halfway across the fader. |
 
 Inspect Julia Bloom by choosing **Buffer A → Laboratory → VRAM → Read selection**. The preview holds the frame you read while the live buffers keep moving.
 
-[![Julia Bloom paused in the VRAM preview while the PS1 keeps drawing](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/docs/screenshots/laboratory.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.4/docs/screenshots/laboratory.jpg)
+[![Julia Bloom paused in the VRAM preview while the PS1 keeps drawing](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.5/docs/screenshots/laboratory.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.5/docs/screenshots/laboratory.jpg)
 
 For preset and fader descriptions, see [Effects](https://github.com/dilbertmarlin/scph-rot/wiki/Effects). For recording options, see [Capture](https://github.com/dilbertmarlin/scph-rot/wiki/Capture).
