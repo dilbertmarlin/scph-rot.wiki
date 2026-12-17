@@ -7,6 +7,7 @@ Start with the part of the game you want to change. The **Apply to** row, the **
 | Which textures a surface shows | **Instant Effects → TPage VRAM Hijack** | Redirects texture lookups while the GPU draws. Each preset has its own targets. |
 | Colors on indexed surfaces | **Instant Effects → CLUT Memory Rot** | Changes which color lookup table (CLUT) a polygon reads. Direct-color textures may look unchanged. |
 | How a texture wraps around a model | **Instant Effects → UV Barcode Tear** | Stretches or repeats strips by changing texture coordinates. |
+| Streaks that move with a surface | **Surfaces → Pixel Sort** | Rearranges the original pixels in the texture the game draws. |
 | Pixels in one texture or screen region | **Apply to → Glitch & Warp → Live Texture & Video FX** | Writes to the selected rectangle in video memory (VRAM). **Images** and **RAM Art** also use this selection. |
 | Geometry or game data | **Glitch & Warp → Memory Target** | Changes the selected structure or range in main memory (RAM). Save a checkpoint first. |
 | Sound and motion | **Circuit Lab → SPU Audio** or **Patchbay** | Changes the PS1 sound processor (SPU) or uses a signal to drive an effect. |
@@ -15,7 +16,7 @@ Start with the part of the game you want to change. The **Apply to** row, the **
 
 ## Pick a surface on screen
 
-[![A small wall section selected on the cabin, with the matching PS1 texture and the result of Bit rotate](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.1/docs/screenshots/pick-surface.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.1/docs/screenshots/pick-surface.jpg)
+[![A small wall section selected on the cabin, with the matching PS1 texture and the result of Bit rotate](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.2/docs/screenshots/pick-surface.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.2/docs/screenshots/pick-surface.jpg)
 
 1. Save a checkpoint in a textured scene. In **Studio → Effects → Surfaces**, click **Pick**, then click the PS1 screen. Pause for a moving target. The studio maps textured polygons in RAM to likely texture coordinates. Choose another thumbnail if several polygons overlap.
 2. Try **Bit rotate** at a low amount, then **Corrupt**. For one-click edits, enable **Corrupt immediately on pick**. **Brush** paints along the pointer's path with the selected radius. **Unpin** lets you switch textures. The same patch can appear on several objects.
@@ -23,6 +24,16 @@ Start with the part of the game you want to change. The **Apply to** row, the **
 4. **Textures** lists the pages and palettes found in the current polygon lists. Indexed textures use a color lookup table (CLUT). **Cycle palette** changes every surface sharing that palette. **Target VRAM** selects the source words for inspection.
 
 Pre-rendered movies, sprites and games that reuse packet memory can leave few matches. Try another frame, or choose **Textures → Decode a Video Memory selection**. Drag over the raw data in Video Memory, choose 4, 8 or 15 bits per pixel and enter the CLUT origin for indexed textures. Check the decoded preview before writing.
+
+## Sort a texture
+
+1. In the **3D Test Scene**, save a checkpoint. Open **Advanced → Studio → Effects → Surfaces → Textures**. Choose the thumbnail with the cabin door and windows. The preview should show a 128 × 128 texture at VRAM 448, 0. In a game, use **Pick** to select a textured wall or model.
+2. Choose **Pixel Sort**. Set **Bright end** to **Down** and **Amount** to 88. Click **Sort texture**. Resume the game if paused and turn the camera. The streaks stay on the wall in PCSX-Redux. Other objects using the same texture change too.
+3. Press **U** to restore the texture. Try **Right** for horizontal streaks, or switch to **Brush** and drag over part of a surface. Directions follow the texture, so a rotated wall can show streaks at a different angle.
+
+Raise **Amount** to include darker pixels. At 100, the sort reaches every brightness level. Transparent pixels, changes in the PS1 transparency bit and gaps in a brush stroke split the streaks. If nothing moves, try the opposite direction or another area.
+
+Each click writes once to video memory. A game can reload the texture and replace your edit. Pixel Sort needs a checkpoint and a current GPU scan. If the selection overlaps a detected screen buffer or its own palette, choose a smaller area or another texture.
 
 ## Game profiles and 3D controls
 
@@ -49,7 +60,7 @@ A recognized game adds controls below the monitor and named memory targets. Othe
 
 | One-shot texture edit | A sound-driven effect |
 | --- | --- |
-| [![Glitch and Warp with VHS Tear selected, Intensity at 25 percent and Live unchecked](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.1/docs/screenshots/game-vhs.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.1/docs/screenshots/game-vhs.jpg) | [![Patchbay with Music Bass driving GPU Polygon Shatter through a cable at 40 percent gain](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.1/docs/screenshots/game-patchbay.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.1/docs/screenshots/game-patchbay.jpg) |
+| [![Glitch and Warp with VHS Tear selected, Intensity at 25 percent and Live unchecked](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.2/docs/screenshots/game-vhs.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.2/docs/screenshots/game-vhs.jpg) | [![Patchbay with Music Bass driving GPU Polygon Shatter through a cable at 40 percent gain](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.2/docs/screenshots/game-patchbay.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.2/docs/screenshots/game-patchbay.jpg) |
 
 ## Make the room move to the bass
 
