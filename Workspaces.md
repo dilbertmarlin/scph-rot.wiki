@@ -4,7 +4,7 @@ Select **Advanced** below the monitor to see all three workspaces. Each workspac
 
 | Workspace | Tools |
 | --- | --- |
-| **Studio** | Shape the picture in **Effects** and **Synth**. Save looks in **Scenes**, create variations in **Evolution** and record controls in **Timeline**. |
+| **Studio** | Shape the picture in **Effects** and **Synth**. Use [Chaos](https://github.com/dilbertmarlin/scph-rot/wiki/Effects#chaos-mode) to remix a game on a timer or beat. Save looks in **Scenes**, create variations in **Evolution** and record controls in **Timeline**. |
 | **Performance** | Play effect pads and eight macros in **Live**. Store and blend looks in **A/B Mix**. Map a controller in **MIDI**. |
 | **Laboratory** | Scan the current game or synth in **Discover**. Inspect **RAM** and **VRAM** and manage saved targets in **Profile**. The synth keeps its own targets separate from the cabin. |
 
@@ -24,7 +24,7 @@ On a narrow window the workspaces move below the monitor. Scroll down to reach t
 
 **Studio → Scenes → Corruption history** keeps up to 12 temporary PS1 snapshots with thumbnails. Use **Keep frame** or leave **Auto-capture after edits** on. Restoring a frame replaces the current undo stack. Save a scene before switching programs or reloading the browser if you want to keep it.
 
-[![Nine frame captures rendered by the PS1 in Evolution, with the original two-layer synth restored](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.5/docs/screenshots/evolution-live.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.3.5/docs/screenshots/evolution-live.jpg)
+[![Nine frame captures rendered by the PS1 in Evolution, with the original two-layer synth restored](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.0/docs/screenshots/evolution-live.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.0/docs/screenshots/evolution-live.jpg)
 
 In **Studio → Evolution**, choose **Capture parent** with the PS1 running. Evolution briefly takes over the emulator, restores the same starting state between variations, then returns to it. Keep the RAM loop and image pin off while rendering. Click a preview to apply its settings. **Lock parameters** preserves selected controls when you choose **Generate 9**.
 
