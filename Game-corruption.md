@@ -16,7 +16,7 @@ Start with the part of the game you want to change. The **Apply to** row, the **
 
 ## Pick a surface on screen
 
-[![A small wall section selected on the cabin, with the matching PS1 texture and the result of Bit rotate](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.3/docs/screenshots/pick-surface.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.3/docs/screenshots/pick-surface.jpg)
+[![A small wall section selected on the cabin, with the matching PS1 texture and the result of Bit rotate](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.4/docs/screenshots/pick-surface.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.4/docs/screenshots/pick-surface.jpg)
 
 1. Save a checkpoint in a textured scene. In **Studio → Effects → Surfaces**, click **Pick**, then click the PS1 screen. Pause for a moving target. The studio maps textured polygons in RAM to likely texture coordinates. Choose another thumbnail if several polygons overlap.
 2. Try **Bit rotate** at a low amount, then **Corrupt**. For one-click edits, enable **Corrupt immediately on pick**. **Brush** paints along the pointer's path with the selected radius. **Unpin** lets you switch textures. The same patch can appear on several objects.
@@ -44,7 +44,7 @@ A recognized game adds controls below the monitor and named memory targets. Othe
 | Profile | Try this in gameplay | Reset |
 | --- | --- | --- |
 | [Ape Escape](https://github.com/dilbertmarlin/scph-rot/wiki/Game-profiles#ape-escape) · `SCUS_944.23` | Save a checkpoint by the first waterfall. Choose **Corrupt → Mesh stretch**, jump and press **Mesh stretch** again. Try **Sound RAM → Reverse grains** at low volume. | **Undo** the sound first. Another **Undo** restores the previous mesh and moment. |
-| Tomb Raider · `SLUS_001.52` | Stand near a doorway. Raise **Cave Wall Melt** a little and toggle **Light Pulse**. Compare the walls with **Lara Body Warp** on the character. | **Reset TR1** |
+| [Tomb Raider](https://github.com/dilbertmarlin/scph-rot/wiki/Game-profiles#tomb-raider) · `SLUS_001.52` | At Lara’s Home, try **Corrupt → Room fold**, then **Mesh coil**. Roll the room again while Lara runs. Add **Sound RAM → Pitch steps** at low volume. | **U** undoes one edit. **R** restores the clean checkpoint, including sound. |
 | Dead or Alive · `SLUS_006.06` | In a fight, raise **Fighter 1 Warp** while leaving **Fighter 2 Warp** at zero. Toggle **Arena Wave** to move the stage. | **Reset DOA** |
 | Germs · `SLPS_021.07` | On a street, try **TPage / VRAM Bleed** and **CLUT Palette Rot** separately. Change **Camera FOV** to stretch the view. | **Reset Germs** |
 | Gran Turismo 2 · `SCUS_944.55`, `SCUS_944.88` | Save a checkpoint. In the Shelby replay on either disc, try **Instant Effects → PS1 geometry → Fault Line**. Compare the buckled road with **Studio video → Asphalt Rift**. [Explore all three groups](https://github.com/dilbertmarlin/scph-rot/wiki/Effects#gran-turismo-2). | **Stop All** for geometry and video. For **VRAM**, use **Undo** immediately or **Reset to Clean**. |
@@ -61,7 +61,7 @@ A recognized game adds controls below the monitor and named memory targets. Othe
 
 | One-shot texture edit | A sound-driven effect |
 | --- | --- |
-| [![Glitch and Warp with VHS Tear selected, Intensity at 25 percent and Live unchecked](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.3/docs/screenshots/game-vhs.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.3/docs/screenshots/game-vhs.jpg) | [![Patchbay with Music Bass driving GPU Polygon Shatter through a cable at 40 percent gain](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.3/docs/screenshots/game-patchbay.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.3/docs/screenshots/game-patchbay.jpg) |
+| [![Glitch and Warp with VHS Tear selected, Intensity at 25 percent and Live unchecked](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.4/docs/screenshots/game-vhs.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.4/docs/screenshots/game-vhs.jpg) | [![Patchbay with Music Bass driving GPU Polygon Shatter through a cable at 40 percent gain](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.4/docs/screenshots/game-patchbay.jpg)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.4/docs/screenshots/game-patchbay.jpg) |
 
 ## Make the room move to the bass
 

@@ -1,4 +1,4 @@
-[v3.4.3](https://github.com/dilbertmarlin/scph-rot/releases/tag/v3.4.3) · [SCPH-ROT guide](https://github.com/dilbertmarlin/scph-rot/wiki/Home)
+[v3.4.4](https://github.com/dilbertmarlin/scph-rot/releases/tag/v3.4.4) · [SCPH-ROT guide](https://github.com/dilbertmarlin/scph-rot/wiki/Home)
 
 
 ## Start here

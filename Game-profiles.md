@@ -5,14 +5,14 @@ Pick a game to see the effect in motion, repeat it on your disc and get back to 
 | Game | Research disc | Other recognized discs | Jump to a test |
 | --- | --- | --- | --- |
 | Ape Escape | `SCUS_944.23` | None listed | [Change Spike’s shape](https://github.com/dilbertmarlin/scph-rot/wiki/Game-profiles#ape-escape) |
-| Tomb Raider | `SLUS_001.52` | `SLES_000.24`, `SLPS_006.17` | [Bend the manor windows](https://github.com/dilbertmarlin/scph-rot/wiki/Game-profiles#tomb-raider) |
+| Tomb Raider | `SLUS_001.52` | `SLES_000.24`, `SLPS_006.17` | [Fold the manor and change Lara’s footsteps](https://github.com/dilbertmarlin/scph-rot/wiki/Game-profiles#tomb-raider) |
 | Dead or Alive | `SLUS_006.06` | `SLPS_012.89`, `SLES_012.59` | [Isolate one fighter](https://github.com/dilbertmarlin/scph-rot/wiki/Game-profiles#dead-or-alive) |
 | Germs: Nerawareta Machi | `SLPS_021.07` | None listed | [Change the street view](https://github.com/dilbertmarlin/scph-rot/wiki/Game-profiles#germs) |
 | Gran Turismo 2 | `SCUS_944.55` (Arcade), `SCUS_944.88` (Simulation) | None listed | [Deform a car in a replay](https://github.com/dilbertmarlin/scph-rot/wiki/Game-profiles#gran-turismo-2) |
 
 **Before you start**, choose **Load Game / BIOS → Play**, enter the scene and use **Save Checkpoint**. In **Advanced → Laboratory → Hardware**, compare **Disc serial** with the table. Check **Profile** if the controls look different. Another revision can share a serial but load a different model.
 
-**Try sound in any game.** Turn the volume down, open **Advanced → Studio → Effects → Instant Effects → Sound RAM** and try **Buffer repeat**. Trigger the same action before and after the edit. **Undo** rewinds to the moment before that edit. All four methods changed samples and passed byte-for-byte Undo checks in Ape Escape, Tomb Raider, Dead or Alive, Germs and Gran Turismo 2 Arcade. Only the Ape Escape clip includes the recorded sound comparison. Streamed music can keep playing normally.
+**Try sound in any game.** Turn the volume down, open **Advanced → Studio → Effects → Instant Effects → Sound RAM** and try **Buffer repeat**. Trigger the same action before and after the edit. **Undo** rewinds to the moment before that edit. All four shared methods changed samples and passed byte-for-byte Undo checks in Ape Escape, Tomb Raider, Dead or Alive, Germs and Gran Turismo 2 Arcade. The Ape Escape and Tomb Raider clips include recorded sound comparisons. Streamed music can keep playing normally.
 
 ## Ape Escape
 
@@ -22,9 +22,9 @@ On the US disc, use a dual-stick controller with **Pad 1 → Device type → Ana
 
 **Start at low volume.** The MP4 has game audio and fast motion. The GIF previews the first three takes.
 
-[![Spike jumps in the clean clearing, then two seeds change his mesh, the terrain and the sound bank. Three more combinations follow.](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.3/docs/screenshots/ape-escape.gif)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.3/docs/clips/ape-escape.mp4)
+[![Spike jumps in the clean clearing, then two seeds change his mesh, the terrain and the sound bank. Three more combinations follow.](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.4/docs/screenshots/ape-escape.gif)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.4/docs/clips/ape-escape.mp4)
 
-[Download MP4](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.3/docs/clips/ape-escape.mp4)
+[Download MP4](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.4/docs/clips/ape-escape.mp4)
 
 ### Try the six takes
 
@@ -47,7 +47,7 @@ For the shared methods, see [Corrupt and Sound RAM](https://github.com/dilbertma
 
 Use **Reset to Clean**, then open **Manual targets**. **Head ×3**, **Upper Arms ×3** and **Shoes ×4** isolate parts of the model. They can be combined with each other. Undo them before trying a whole-body edit.
 
-[![Four views of the clearing with mesh across the ground, mesh on the falls, red water and a blue jacket](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.3/docs/screenshots/ape-textures.png)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.3/docs/screenshots/ape-textures.png)
+[![Four views of the clearing with mesh across the ground, mesh on the falls, red water and a blue jacket](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.4/docs/screenshots/ape-textures.png)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.4/docs/screenshots/ape-textures.png)
 
 The top row shows **Net on Grass** and **Net on Waterfall**. The bottom row shows **Red Waterfall** and **Blue Jacket**. Each starts clean. Combine **Net on Waterfall** with **Red Waterfall** before changing the jacket palette. Try **Pixel Sort Net** last with the Time Net equipped. It changes the original mesh the other copies need.
 
@@ -70,24 +70,48 @@ The presets check the 384 × 240 game scene and the data they need. The named se
 
 ## Tomb Raider
 
-**Bend the room around Lara.** At Croft Manor, face the twin windows or a doorway and save a checkpoint.
+**Try two versions of the same run.** On the US disc, enter **Lara’s Home** and face the twin windows. Wait for Lara to finish her introduction, then **Save Checkpoint**. Turn the volume down. The clip includes sudden movement, high contrast and sharp sounds.
 
-[![The window ledge tilts and the ceiling sags around Lara at Croft Manor, then the room straightens](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.3/docs/screenshots/tomb-raider.gif)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.3/docs/clips/tomb-raider.mp4)
+[![A clean run across Croft Manor followed by two seeds that twist the windows, carpet and Lara’s moving model](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.4/docs/screenshots/tomb-raider.gif)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.4/docs/clips/tomb-raider.mp4)
 
-[Download MP4](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.3/docs/clips/tomb-raider.mp4)
+[Download MP4](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.4/docs/clips/tomb-raider.mp4)
 
-1. Raise **Cave Wall Melt** to **48%**. In the US v1.1 clip (`SLUS_001.52`), the ledge lifts on the left while Lara keeps her shape.
-2. Choose **Reset TR1**. The windows straighten at about 3.4 seconds. Now try **Lara Body Warp** against the same windows.
+1. Open **Advanced → Studio → Effects → Instant Effects**. Leave **Stack** on and set **Strength** to **85%**. Type **13** in **Seed** to lock it.
+2. Under **Corrupt**, press **Room fold**, then **Mesh coil**. Under **Sound RAM**, press **Pitch steps**. Roll with **Circle** and hold **Up** to run across the carpet. Listen to the footsteps.
+3. Press **R** to restore the checkpoint. Repeat with **67654**. Compare where the windows end up, how Lara’s arms turn and the notes each step plays. Untick **Lock seed** for a fresh result on every press.
 
-Room and mesh tables let the studio isolate walls, lighting, Lara, enemies and props. World and character textures have separate video memory selections. **Chapter Warp** offers 16 destinations, including Lara’s Home. The [illustrated walkthrough](https://github.com/dilbertmarlin/scph-rot/wiki/Walkthrough) builds a performance in this room.
+The GIF shows the first three takes. Open the 18-second MP4 for all six with game audio. Each row starts from the same checkpoint.
+
+| Time | Seed | Corrupt, in order | Sound RAM |
+| --- | --- | --- | --- |
+| 0s | Original | None | Original footsteps |
+| 3s | 13 | Room fold, Mesh coil | Pitch steps |
+| 6s | 67654 | Room fold, Mesh coil | Pitch steps |
+| 9s | 49417 | Fault planes, Light bands, Object spines | Sample scratch |
+| 12s | 9817 | Fault planes, Light bands, Object spines | Sample scratch |
+| 15s | 13 | Mesh split, Light bands | Sample scratch |
+
+**Keep part of a good roll.** Press **Room fold** again to change just the room while Lara keeps her distorted shape. A wall can pass through the camera. Press **U** to rewind one edit or lower Strength and try another seed. **Reset TR1** restores the geometry and lighting. Use **R** to restore sound too.
+
+### Try the same controls in Caves
+
+[![Caves at the same camera angle, clean and with separate model, room and lighting changes](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.4/docs/screenshots/tomb-raider-caves.png)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.4/docs/screenshots/tomb-raider-caves.png)
+
+At the entrance, save a checkpoint and try each method separately at **85%** with seed **9817**. The top row shows the original and **Mesh split**. The bottom row shows **Fault planes** and **Light bands**. Lara still stands on the original floor even when the visible rock pulls away.
+
+**What we verified.** The six [visual methods](https://github.com/dilbertmarlin/scph-rot/wiki/Effects#tomb-raider) worked in Lara’s Home and Caves on US v1.1 (`SLUS_001.52`). They edit room vertices, lighting, Lara’s moving meshes and fixed scenery in game RAM. **Object spines** affects the chair by the windows and the door at the start of Caves. Other levels and revisions need testing. The European and Japanese profiles retain the original controls and shared rolls.
+
+**Sample scratch** and **Pitch steps** change six movement and impact samples in PS1 sound RAM. We traced them at Lara’s Home by running, jumping, stepping back and hitting a wall. The studio checks for the matching sample bank. If it has changed, return to the checkpoint or try a [shared sound method](https://github.com/dilbertmarlin/scph-rot/wiki/Effects#corrupt-and-sound-ram). Repeated sound edits use the current samples, so restore the checkpoint before comparing seeds.
+
+**Chapter Warp** offers 16 destinations. The [illustrated walkthrough](https://github.com/dilbertmarlin/scph-rot/wiki/Walkthrough) shows the original controls and how to record a performance in this room.
 
 ## Dead or Alive
 
 **Change one fighter.** Pick Tina for Player 1 and Bass for Player 2. Save a checkpoint with space between them. Pause inside the game while PCSX-Redux keeps running.
 
-[![Tina’s shoulders and boots twist on the left while Bass holds his pose on the right in a paused fight](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.3/docs/screenshots/dead-or-alive.gif)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.3/docs/clips/dead-or-alive.mp4)
+[![Tina’s shoulders and boots twist on the left while Bass holds his pose on the right in a paused fight](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.4/docs/screenshots/dead-or-alive.gif)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.4/docs/clips/dead-or-alive.mp4)
 
-[Download MP4](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.3/docs/clips/dead-or-alive.mp4)
+[Download MP4](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.4/docs/clips/dead-or-alive.mp4)
 
 1. Leave **Fighter 2 Warp** off and raise **Fighter 1 Warp** to **45%**. In this US match (`SLUS_006.06`), Tina twists while Bass and the timer stay still.
 2. Choose **Reset DOA**. The original pose returns at about 3.4 seconds. Try **Arena Wave** alone to move the stage.
@@ -98,9 +122,9 @@ The profile reads separate fighter models and skeletal joints. Selectable textur
 
 **Zoom in on the storefront.** In *Germs: Nerawareta Machi*, find the blue car in Downtown Newtown on Day 1. Face the lit windows and save a checkpoint. The clip uses the English v1.2 translation of `SLPS_021.07`.
 
-[![The storefront fills the view and the blue car disappears off the left edge while the clock and compass stay in place](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.3/docs/screenshots/germs.gif)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.3/docs/clips/germs.mp4)
+[![The storefront fills the view and the blue car disappears off the left edge while the clock and compass stay in place](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.4/docs/screenshots/germs.gif)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.4/docs/clips/germs.mp4)
 
-[Download MP4](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.3/docs/clips/germs.mp4)
+[Download MP4](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.4/docs/clips/germs.mp4)
 
 1. Set **Camera FOV** to **Tunnel +50%**. The PS1 projection distance rose from 228 to 447 here. The car disappears while the clock and compass stay fixed.
 2. Choose **Reset Germs**. At about 3.4 seconds, the distance returns to 228 and the car reappears. Try **TPage / VRAM Bleed** to compare textures with perspective.
@@ -111,9 +135,9 @@ The studio scans loaded PlayStation models (TMDs) and groups them into town geom
 
 **Separate the wheels from the bodywork.** Wait at the title screen for the Shelby GT350 ’66 replay. Choose **Save Checkpoint**, open [Advanced → Studio → Effects → Instant Effects](https://github.com/dilbertmarlin/scph-rot/wiki/Effects#gran-turismo-2) and select **PS1 geometry**. Turn **Stack** off.
 
-[![Wheels swell on passing cars, return to normal, then the green Shelby’s body folds as it passes the camera](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.3/docs/screenshots/gran-turismo-2.gif)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.3/docs/clips/gran-turismo-2.mp4)
+[![Wheels swell on passing cars, return to normal, then the green Shelby’s body folds as it passes the camera](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.4/docs/screenshots/gran-turismo-2.gif)](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.4/docs/clips/gran-turismo-2.mp4)
 
-[Download MP4](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.3/docs/clips/gran-turismo-2.mp4)
+[Download MP4](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.4/docs/clips/gran-turismo-2.mp4)
 
 1. Choose **Wheel Bloom** at its default **72%** strength. Watch the tires grow past the wheel arches. Choose **Stop All**.
 2. Choose **Accordion Body** at **74%**. Watch the bodywork twist independently of the wheels, then choose **Stop All** again. In this six-second Arcade clip (`SCUS_944.55`), the wheels change first and the body starts bending around 3.3 seconds.

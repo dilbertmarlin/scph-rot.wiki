@@ -50,11 +50,25 @@ The studio looks for textured polygons and excludes pages overlapping reported d
 
 At the [opening waterfall](https://github.com/dilbertmarlin/scph-rot/wiki/Game-profiles#ape-escape), try **Mesh stretch** and **Page interleave** together. You can reroll the model while the terrain stays broken. The separate **Manual targets** tab has precise edits for checking a single part or palette on the original data.
 
+### Tomb Raider
+
+Play the [Croft Manor comparison](https://github.com/dilbertmarlin/scph-rot/wiki/Game-profiles#tomb-raider) on the US disc. With **Stack** on, pick one method from each row. Rolling the same target again replaces that shape or lighting pattern. The sound methods work on the samples currently loaded, so repeated edits can build up.
+
+| Target | What to try |
+| --- | --- |
+| Rooms | **Room fold** twists walls at different heights. **Fault planes** splits a room into slabs and moves them apart. Collision stays in its original place. |
+| Light | **Light bands** changes the ambient light in each room and the shading at individual corners. Try it after a room roll. |
+| Lara | **Mesh split** pulls clusters of vertices apart. **Mesh coil** winds each moving part around an axis. Roll or jump to see how each part moves. |
+| Scenery | **Object spines** stretches selected points on fixed objects. Try the chair beside the windows or the door at the start of Caves. |
+| Sound RAM | At Lara’s Home, **Sample scratch** reads pieces of movement sounds forwards and backwards. **Pitch steps** loops tiny pieces into notes. Run after pressing either button. |
+
+The original **Game effects** and sliders remain available. **Reset TR1** restores geometry and lighting. Use **Reset to Clean** for the whole scene, including sound.
+
 ### Studio video
 
 Choose **Instant Effects → Studio video** in the cabin or any game, including games without a custom profile. Turn **Stack** off and try **Pileup**. Pan the camera to see old frames break into moving blocks. **Strong effects can flash or change color rapidly.** Start with a single layer and press **K** to stop.
 
-![Pileup folds a synthetic test signal into a tunnel. The seven Studio video pads are on the right.](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.3/docs/screenshots/studio-video.jpg)
+![Pileup folds a synthetic test signal into a tunnel. The seven Studio video pads are on the right.](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.4/docs/screenshots/studio-video.jpg)
 
 Watch **PS1 Screen** in the studio. These layers process the incoming 15-bit picture, including the HUD, for the monitor and recordings. The separate emulator window, game memory and 24-bit movies stay unchanged. In **Circuit Lab → Active Signal Rack**, adjust **Strength** and **Speed**. Raise **Coverage from bottom** to extend the effect higher up the picture.
 
@@ -76,7 +90,7 @@ Watch **PS1 Screen** in the studio. These layers process the incoming 15-bit pic
 4. Set **Change every** to **2 seconds** and choose **Start auto**. Try **2 beats** with **Demo Beat**, a song or a mic. The meter responds to bass hits. Choose **Start auto** again if you changed the source. **Pause auto** holds the current mix while the effects keep moving.
 5. Name the mix and choose **Save recipe**. This pauses automatic changes and saves the entire rack, including your manual layers. To recall it, choose **Studio → Effects → Circuit Lab → Glitch Recipes → Replace**. A recipe restores the layer settings. The live picture, frame history, music, locks and automatic changes depend on the session.
 
-![Chaos at 90% on a synthetic test signal. Tunnel Vision is held while other video and polygon settings can change.](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.3/docs/screenshots/chaos.jpg)
+![Chaos at 90% on a synthetic test signal. Tunnel Vision is held while other video and polygon settings can change.](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.4/docs/screenshots/chaos.jpg)
 
 **Clear Chaos** removes every Chaos layer, even the locked ones. Other rack effects stay in place. **Undo** steps back one edit. Leaving Chaos pauses automatic changes. Press **K** for **Stop All** or **R** for **Reset to Clean**. Video Synth has [separate controls](https://github.com/dilbertmarlin/scph-rot/wiki/Video-Synth).
 
@@ -117,7 +131,7 @@ On either North American disc, wait at the title screen for the Shelby GT350 ’
 
 **PS1 geometry** changes the models and replay camera in emulated RAM. Watch the result in both PCSX-Redux and the studio.
 
-![Illustrated comparison of the clean view, stretching bodywork, enlarged wheels, buckled road, leaning scenery, two camera views and Total Wreck.](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.3/docs/screenshots/gt2-geometry.png)
+![Illustrated comparison of the clean view, stretching bodywork, enlarged wheels, buckled road, leaning scenery, two camera views and Total Wreck.](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.4/docs/screenshots/gt2-geometry.png)
 
 | Preset | What to watch |
 | --- | --- |
@@ -146,7 +160,7 @@ Use **Undo** for the last edit or **Stop All** to restore the geometry. Checkpoi
 
 The [seven Studio video presets](https://github.com/dilbertmarlin/scph-rot/wiki/Effects#studio-video) also work in this replay. Try **Asphalt Rift** to curl the road into strips without changing the car models.
 
-![Illustrations of seven Studio video presets followed by Body Static and Zebra Road, the two VRAM edits.](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.3/docs/screenshots/gt2-presets.png)
+![Illustrations of seven Studio video presets followed by Body Static and Zebra Road, the two VRAM edits.](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.4/docs/screenshots/gt2-presets.png)
 
 **VRAM** writes directly to the game’s textures once, outside the rack. In a 320 × 240 race or replay in 15-bit color, choose **Stop All**, then **Save Checkpoint**. Select **VRAM** and try **Body Static** on the green Shelby or **Zebra Road** on the track. Use **Undo** immediately after a write or **Reset to Clean** to reload the checkpoint. **Stop All** clears the undo history and leaves texture edits in place.
 
