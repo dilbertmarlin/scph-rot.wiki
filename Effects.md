@@ -21,11 +21,15 @@ In **Simple**, click a picture and drag **Strength**. Each choice replaces the p
 
 Open **Advanced → Studio → Effects**. The badge identifies the active game profile. Each preset chooses its own targets. Turn **Stack** off to try presets separately. Leave it on to combine them. In **Circuit Lab → Active Signal Rack**, click **ON** to bypass a module and **BYP** to hear or see it again.
 
+### Ape Escape
+
+In the [opening waterfall clearing](https://github.com/dilbertmarlin/scph-rot/wiki/Game-profiles#ape-escape), try **PS1 geometry → Shoes ×4** and jump. Under **VRAM**, choose **Net on Waterfall** then **Red Waterfall** to change the pattern and colors independently. These are one-time edits. **Stack** controls live layers. Use **Undo** or **Reset to Clean** to reverse memory edits before trying another combination.
+
 ### Studio video
 
 Choose **Instant Effects → Studio video** in the cabin or any game, including games without a custom profile. Turn **Stack** off and try **Pileup**. Pan the camera to see old frames break into moving blocks. **Strong effects can flash or change color rapidly.** Start with a single layer and press **K** to stop.
 
-![Pileup folds a synthetic test signal into a tunnel. The seven Studio video pads are on the right.](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.2/docs/screenshots/studio-video.jpg)
+![Pileup folds a synthetic test signal into a tunnel. The seven Studio video pads are on the right.](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.3/docs/screenshots/studio-video.jpg)
 
 Watch **PS1 Screen** in the studio. These layers process the incoming 15-bit picture, including the HUD, for the monitor and recordings. The separate emulator window, game memory and 24-bit movies stay unchanged. In **Circuit Lab → Active Signal Rack**, adjust **Strength** and **Speed**. Raise **Coverage from bottom** to extend the effect higher up the picture.
 
@@ -47,7 +51,7 @@ Watch **PS1 Screen** in the studio. These layers process the incoming 15-bit pic
 4. Set **Change every** to **2 seconds** and choose **Start auto**. Try **2 beats** with **Demo Beat**, a song or a mic. The meter responds to bass hits. Choose **Start auto** again if you changed the source. **Pause auto** holds the current mix while the effects keep moving.
 5. Name the mix and choose **Save recipe**. This pauses automatic changes and saves the entire rack, including your manual layers. To recall it, choose **Studio → Effects → Circuit Lab → Glitch Recipes → Replace**. A recipe restores the layer settings. The live picture, frame history, music, locks and automatic changes depend on the session.
 
-![Chaos at 90% on a synthetic test signal. Tunnel Vision is held while other video and polygon settings can change.](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.2/docs/screenshots/chaos.jpg)
+![Chaos at 90% on a synthetic test signal. Tunnel Vision is held while other video and polygon settings can change.](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.3/docs/screenshots/chaos.jpg)
 
 **Clear Chaos** removes every Chaos layer, even the locked ones. Other rack effects stay in place. **Undo** steps back one edit. Leaving Chaos pauses automatic changes. Press **K** for **Stop All** or **R** for **Reset to Clean**. Video Synth has [separate controls](https://github.com/dilbertmarlin/scph-rot/wiki/Video-Synth).
 
@@ -88,7 +92,7 @@ On either North American disc, wait at the title screen for the Shelby GT350 ’
 
 **PS1 geometry** changes the models and replay camera in emulated RAM. Watch the result in both PCSX-Redux and the studio.
 
-![Illustrated comparison of the clean view, stretching bodywork, enlarged wheels, buckled road, leaning scenery, two camera views and Total Wreck.](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.2/docs/screenshots/gt2-geometry.png)
+![Illustrated comparison of the clean view, stretching bodywork, enlarged wheels, buckled road, leaning scenery, two camera views and Total Wreck.](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.3/docs/screenshots/gt2-geometry.png)
 
 | Preset | What to watch |
 | --- | --- |
@@ -117,7 +121,7 @@ Use **Undo** for the last edit or **Stop All** to restore the geometry. Checkpoi
 
 The [seven Studio video presets](https://github.com/dilbertmarlin/scph-rot/wiki/Effects#studio-video) also work in this replay. Try **Asphalt Rift** to curl the road into strips without changing the car models.
 
-![Illustrations of seven Studio video presets followed by Body Static and Zebra Road, the two VRAM edits.](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.2/docs/screenshots/gt2-presets.png)
+![Illustrations of seven Studio video presets followed by Body Static and Zebra Road, the two VRAM edits.](https://raw.githubusercontent.com/dilbertmarlin/scph-rot/v3.4.3/docs/screenshots/gt2-presets.png)
 
 **VRAM** writes directly to the game’s textures once, outside the rack. In a 320 × 240 race or replay in 15-bit color, choose **Stop All**, then **Save Checkpoint**. Select **VRAM** and try **Body Static** on the green Shelby or **Zebra Road** on the track. Use **Undo** immediately after a write or **Reset to Clean** to reload the checkpoint. **Stop All** clears the undo history and leaves texture edits in place.
 
