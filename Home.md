@@ -10,7 +10,7 @@ New to the studio? Choose **3D Test Scene**, point the camera at the cabin and t
 
 ## Game profiles
 
-- [Game profiles and research](https://github.com/dilbertmarlin/scph-rot/wiki/Game-profiles) — Watch short clips and try the controls in Ape Escape, Tomb Raider, Dead or Alive, Germs and Gran Turismo 2. Check which discs need testing.
+- [Game profiles and research](https://github.com/dilbertmarlin/scph-rot/wiki/Game-profiles) — Hear two seeds change the same jump in Ape Escape. Try the illustrated tests in Tomb Raider, Dead or Alive, Germs and Gran Turismo 2.
 - [Add a game with an LLM](https://github.com/dilbertmarlin/scph-rot/wiki/Adding-a-game-with-an-LLM) — Use the starter prompts to reverse engineer one effect in a game you know.
 
 **Have a working profile?** [Send a pull request](https://github.com/dilbertmarlin/scph-rot/blob/main/CONTRIBUTING.md). Your coding assistant can write up the findings and tests for you.
